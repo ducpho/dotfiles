@@ -11,7 +11,9 @@ function doIt() {
 		--exclude "bootstrap.sh" \
 		--exclude "README.md" \
 		--exclude "LICENSE-MIT.txt" \
+		--exclude "LaunchAgents/" \
 		-avh --no-perms . ~;
+	rsync -avh --no-perms LaunchAgents/. ~/Library/LaunchAgents/
 	source ~/.bash_profile;
 }
 
