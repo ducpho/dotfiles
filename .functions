@@ -374,3 +374,8 @@ gw() {
   dir=$(git worktree list | fzf --height 40% --reverse | awk '{print $1}')
   [ -n "$dir" ] && cd "$dir" && "$EDITOR" .
 }
+
+# start claude on Zenyo account
+claude-zenyo()  {
+  CLAUDE_CONFIG_DIR=~/.claude-zenyo  command claude "$@"
+}
