@@ -82,3 +82,6 @@ export NVM_DIR="$HOME/Library/Application Support/Herd/config/nvm"
 
 # uv (Python package manager)
 . "$HOME/.local/bin/env"
+
+# worktrunk
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init bash)"; fi
