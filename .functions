@@ -372,5 +372,5 @@ function fixfr()  {
 gw() {
   local dir
   dir=$(git worktree list | fzf --height 40% --reverse | awk '{print $1}')
-  [ -n "$dir" ] && cd "$dir" && code .
+  [ -n "$dir" ] && cd "$dir" && "$EDITOR" .
 }
