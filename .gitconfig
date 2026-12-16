@@ -1,7 +1,7 @@
 [alias]
 
 	# View abbreviated SHA, description, and history graph of the latest 20 commits.
-	l = log --pretty=oneline -n 20 --graph --abbrev-commit
+	l = log --pretty='%C(yellow)%h %Creset%s %Cgreen%cn %Cred%d %Cblue%ad' -n 20 --graph --abbrev-commit  --decorate --date=human
 
 	# View the current working tree status using the short format.
 	s = status -s
@@ -45,7 +45,7 @@
 		echo 'Done!'; \
 	}; f"
 
-	
+
 
 	# Show verbose output about tags, branches or remotes
 	tags = tag -l

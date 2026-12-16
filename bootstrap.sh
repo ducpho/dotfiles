@@ -13,7 +13,7 @@ function doIt() {
 		--exclude "LICENSE-MIT.txt" \
 		--exclude "LaunchAgents/" \
 		-avh --no-perms . ~;
-	rsync -avh --no-perms LaunchAgents/. ~/Library/LaunchAgents/
+	# rsync -avh --no-perms LaunchAgents/. ~/Library/LaunchAgents/
 	source ~/.bash_profile;
 }
 
