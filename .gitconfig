@@ -28,7 +28,7 @@
 	ca = !git add ':(exclude,attr:builtin_objectmode=160000)' && git commit -av
 
 	# Switch to a branch, creating it if necessary.
-	go = "!f() { git checkout -b \"$1\" 2> /dev/null || git checkout \"$1\"; }; f"
+	go = "!f() { git switch -b \"$1\" 2> /dev/null || git switch \"$1\"; }; f"
 
 	# Prune all merged branches (local and remote), protecting main/master/production/staging.
 	prune = "!f() { echo 'Fetching and pruning stale remote tracking refs...'; \
